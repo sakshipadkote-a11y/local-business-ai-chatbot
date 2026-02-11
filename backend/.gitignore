@@ -1,0 +1,13 @@
+# env
+backend/.env
+
+# vscode
+.vscode/
+
+# python
+__pycache__/
+*.pyc
+
+# node
+node_modules/
+dist/
